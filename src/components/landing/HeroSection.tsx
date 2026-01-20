@@ -9,7 +9,11 @@ export function HeroSection() {
   const sectionRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    setIsVisible(true);
+    // Small delay to ensure initial state is rendered before fade-in
+    const timer = setTimeout(() => {
+      setIsVisible(true);
+    }, 50);
+    return () => clearTimeout(timer);
   }, []);
 
   return (
