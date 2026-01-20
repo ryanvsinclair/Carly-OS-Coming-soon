@@ -34,7 +34,7 @@ export function HeroSection() {
           </h1>
           
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-12 leading-relaxed font-light">
-            Message dealerships, negotiate, and finalize purchases—all while keeping your email and phone number private.
+            Carly is a vehicle marketplace where you can message dealerships, negotiate, finalize purchases, book test drives, and schedule service appointments—all with identity privacy first. No more random credit checks or spam calls.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
