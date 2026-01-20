@@ -3,9 +3,17 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+} from '@/components/ui/dialog';
 
 export function CTASection() {
   const [isVisible, setIsVisible] = useState(false);
+  const [isDialogOpen, setIsDialogOpen] = useState(false);
   const sectionRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -43,21 +51,30 @@ export function CTASection() {
             <Button
               size="lg"
               variant="secondary"
-              className="rounded-xl text-base bg-white text-primary hover:bg-white/90 font-medium group"
+              className="rounded-xl text-base bg-white text-primary hover:bg-white/90 font-medium group transition-all hover:scale-[0.98] active:scale-[0.98]"
+              onClick={() => setIsDialogOpen(true)}
             >
               Start Exploring
               <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              className="rounded-xl text-base border-2 border-white/30 text-white hover:bg-white/10 hover:text-white font-medium"
-            >
-              See How It Works
-            </Button>
           </div>
         </div>
       </div>
+
+      <Dialog open={isDialogOpen} onOpenChange={setIsDialogOpen}>
+        <DialogContent className="sm:max-w-md">
+          <DialogHeader>
+            <DialogTitle className="text-2xl font-semibold text-center">
+              Coming Soon
+            </DialogTitle>
+            <DialogDescription className="text-center pt-4 text-base">
+              Carly is still in development. Check back on{' '}
+              <span className="font-semibold text-primary">March 1st, 2026</span> to start your
+              privacy-first car buying journey!
+            </DialogDescription>
+          </DialogHeader>
+        </DialogContent>
+      </Dialog>
     </section>
   );
 }

@@ -4,11 +4,19 @@ import { Button } from '@/components/ui/button';
 import { Moon, Sun, Menu, X } from 'lucide-react';
 import { useTheme } from 'next-themes';
 import { useEffect, useState } from 'react';
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+} from '@/components/ui/dialog';
 
 export function Header() {
   const { theme, setTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isDialogOpen, setIsDialogOpen] = useState(false);
 
   useEffect(() => {
     setMounted(true);
@@ -54,7 +62,7 @@ export function Header() {
               <Moon className="w-5 h-5" />
             )}
           </button>
-          <Button className="hidden md:inline-flex rounded-xl">Get Started</Button>
+          <Button className="hidden md:inline-flex rounded-xl" onClick={() => setIsDialogOpen(true)}>Get Started</Button>
           
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -80,10 +88,25 @@ export function Header() {
                 {link.label}
               </a>
             ))}
-            <Button className="w-full rounded-xl">Get Started</Button>
+            <Button className="w-full rounded-xl" onClick={() => setIsDialogOpen(true)}>Get Started</Button>
           </nav>
         </div>
       )}
+
+      <Dialog open={isDialogOpen} onOpenChange={setIsDialogOpen}>
+        <DialogContent className="sm:max-w-md">
+          <DialogHeader>
+            <DialogTitle className="text-2xl font-semibold text-center">
+              Coming Soon
+            </DialogTitle>
+            <DialogDescription className="text-center pt-4 text-base">
+              Carly is still in development. Check back on{' '}
+              <span className="font-semibold text-primary">February 14th</span> to join our
+              early access waitlist!
+            </DialogDescription>
+          </DialogHeader>
+        </DialogContent>
+      </Dialog>
     </header>
   );
 }
