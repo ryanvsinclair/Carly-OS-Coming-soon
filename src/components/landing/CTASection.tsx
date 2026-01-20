@@ -10,6 +10,7 @@ import {
   DialogHeader,
   DialogTitle,
 } from '@/components/ui/dialog';
+import { SectionNavigation } from './SectionNavigation';
 
 export function CTASection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -34,7 +35,7 @@ export function CTASection() {
   }, []);
 
   return (
-    <section ref={sectionRef} className="py-24 px-6">
+    <section id="cta-section" ref={sectionRef} className="py-24 px-6">
       <div className="max-w-4xl mx-auto">
         <div
           className={`bg-gradient-to-br from-primary via-primary to-secondary rounded-3xl p-12 md:p-16 text-center text-white shadow-2xl transition-all duration-1000 ${
@@ -58,6 +59,8 @@ export function CTASection() {
               <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </Button>
           </div>
+          
+          <SectionNavigation prevSection="identity-control-section" />
         </div>
       </div>
 

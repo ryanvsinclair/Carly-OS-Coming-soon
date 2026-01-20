@@ -2,6 +2,7 @@
 
 import { Search, MessageCircle, ShieldCheck, Share2, ShoppingCart } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
+import { SectionNavigation } from './SectionNavigation';
 
 export function HowItWorksSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -54,7 +55,7 @@ export function HowItWorksSection() {
   ];
 
   return (
-    <section ref={sectionRef} id="how-it-works" className="py-24 px-6">
+    <section id="how-it-works-section" ref={sectionRef} className="py-24 px-6">
       <div className="max-w-7xl mx-auto">
         <div
           className={`text-center mb-16 transition-all duration-700 ${
@@ -145,6 +146,8 @@ export function HowItWorksSection() {
             </div>
           </div>
         </div>
+        
+        <SectionNavigation prevSection="solution-section" nextSection="time-saved-section" />
       </div>
     </section>
   );

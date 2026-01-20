@@ -2,6 +2,7 @@
 
 import { Mail, Clock, FileText } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
+import { SectionNavigation } from './SectionNavigation';
 
 export function ProblemSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -84,6 +85,8 @@ export function ProblemSection() {
             );
           })}
         </div>
+        
+        <SectionNavigation prevSection="hero-section" nextSection="solution-section" />
       </div>
     </section>
   );

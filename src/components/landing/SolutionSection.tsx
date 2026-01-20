@@ -2,6 +2,7 @@
 
 import { Shield, MessageSquare, CheckCircle } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
+import { SectionNavigation } from './SectionNavigation';
 
 export function SolutionSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -44,7 +45,7 @@ export function SolutionSection() {
   ];
 
   return (
-    <section ref={sectionRef} className="py-24 px-6 bg-muted/30 noise-texture">
+    <section id="solution-section" ref={sectionRef} className="py-24 px-6 bg-muted/30 noise-texture">
       <div className="max-w-7xl mx-auto">
         <div
           className={`text-center mb-16 transition-all duration-700 ${
@@ -153,6 +154,8 @@ export function SolutionSection() {
             </div>
           </div>
         </div>
+        
+        <SectionNavigation prevSection="problem-section" nextSection="how-it-works-section" />
       </div>
     </section>
   );

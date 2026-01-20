@@ -3,6 +3,7 @@
 import { Switch } from '@/components/ui/switch';
 import { Eye, EyeOff, Lock, Mail, Phone, FileText } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
+import { SectionNavigation } from './SectionNavigation';
 
 export function IdentityControlSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -63,7 +64,7 @@ export function IdentityControlSection() {
   ];
 
   return (
-    <section ref={sectionRef} className="py-24 px-6 bg-muted/30 noise-texture">
+    <section id="identity-control-section" ref={sectionRef} className="py-24 px-6 bg-muted/30 noise-texture">
       <div className="max-w-7xl mx-auto">
         <div
           className={`text-center mb-16 transition-all duration-700 ${
@@ -187,6 +188,8 @@ export function IdentityControlSection() {
             </div>
           </div>
         </div>
+        
+        <SectionNavigation prevSection="trust-layer-section" nextSection="cta-section" />
       </div>
     </section>
   );

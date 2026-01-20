@@ -3,6 +3,7 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
+import { SectionNavigation } from './SectionNavigation';
 
 export function HeroSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -18,6 +19,7 @@ export function HeroSection() {
 
   return (
     <section
+      id="hero-section"
       ref={sectionRef}
       className="relative min-h-screen flex items-center justify-center pt-16 noise-texture overflow-hidden"
     >
@@ -51,6 +53,8 @@ export function HeroSection() {
               Why We Exist
             </Button>
           </div>
+
+          <SectionNavigation nextSection="problem-section" />
         </div>
 
 

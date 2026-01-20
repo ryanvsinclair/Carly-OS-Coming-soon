@@ -2,6 +2,7 @@
 
 import { Clock, X, Check } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
+import { SectionNavigation } from './SectionNavigation';
 
 export function TimeSavedSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -43,7 +44,7 @@ export function TimeSavedSection() {
   ];
 
   return (
-    <section ref={sectionRef} id="benefits" className="py-24 px-6 bg-muted/30 noise-texture">
+    <section id="time-saved-section" ref={sectionRef} className="py-24 px-6 bg-muted/30 noise-texture">
       <div className="max-w-7xl mx-auto">
         <div
           className={`text-center mb-16 transition-all duration-700 ${
@@ -143,6 +144,8 @@ export function TimeSavedSection() {
             </div>
           ))}
         </div>
+        
+        <SectionNavigation prevSection="how-it-works-section" nextSection="trust-layer-section" />
       </div>
     </section>
   );

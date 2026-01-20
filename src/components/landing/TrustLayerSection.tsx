@@ -2,6 +2,7 @@
 
 import { Building2, Car, MessageSquareText } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
+import { SectionNavigation } from './SectionNavigation';
 
 export function TrustLayerSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -47,7 +48,7 @@ export function TrustLayerSection() {
   ];
 
   return (
-    <section ref={sectionRef} id="trust" className="py-24 px-6">
+    <section id="trust-layer-section" ref={sectionRef} className="py-24 px-6">
       <div className="max-w-7xl mx-auto">
         <div
           className={`text-center mb-16 transition-all duration-700 ${
@@ -127,6 +128,8 @@ export function TrustLayerSection() {
             </p>
           </div>
         </div>
+        
+        <SectionNavigation prevSection="time-saved-section" nextSection="identity-control-section" />
       </div>
     </section>
   );
