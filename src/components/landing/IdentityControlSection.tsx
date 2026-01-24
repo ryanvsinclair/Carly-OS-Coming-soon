@@ -59,7 +59,7 @@ export function IdentityControlSection() {
       key: 'identity' as const,
       icon: Lock,
       title: 'Verified Identity',
-      description: 'Share your verified identity',
+      description: 'Share your verified identity for bill of sale',
     },
     {
       key: 'documents' as const,
@@ -107,7 +107,7 @@ export function IdentityControlSection() {
                   alt="2024 BMW M5 Competition"
                   className="w-full h-full object-cover"
                 />
-                
+
                 {/* Verified Badge */}
                 <div className="absolute top-3 left-3 z-20">
                   <div className="flex items-center gap-1.5 bg-emerald-500 text-white text-xs font-medium px-3 py-1.5 rounded-full">
@@ -115,7 +115,7 @@ export function IdentityControlSection() {
                     <span>Carly Verified</span>
                   </div>
                 </div>
-                
+
                 {/* Heart Button */}
                 <button
                   onClick={(e) => {
@@ -130,7 +130,7 @@ export function IdentityControlSection() {
                     }`}
                   />
                 </button>
-                
+
                 {/* Dealer Banner Overlay */}
                 <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-r from-blue-600/40 via-blue-500/35 via-30% to-transparent to-50% backdrop-blur-sm">
                   <div className="flex items-center gap-1.5 px-4 py-2 text-xs text-white">
@@ -141,18 +141,18 @@ export function IdentityControlSection() {
                   </div>
                 </div>
               </div>
-              
+
               {/* Content */}
               <div className="relative p-5 bg-[#1A1D24]">
                 <div className={`transition-all duration-200 ${isHoveringCard ? 'blur-sm' : ''}`}>
                   <h3 className="text-xl font-semibold mb-2 text-white">
                     2024 BMW M5 Competition
                   </h3>
-                  
+
                   <div className="text-3xl font-bold text-white mb-4">
                     $89,900
                   </div>
-                  
+
                   <div className="grid grid-cols-2 gap-3 text-sm text-gray-400 mb-4">
                     <div className="flex items-center gap-1.5">
                       <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -161,14 +161,14 @@ export function IdentityControlSection() {
                       </svg>
                       <span>12,450 miles</span>
                     </div>
-                    
+
                     <div className="flex items-center gap-1.5">
                       <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
                       </svg>
                       <span>Gas</span>
                     </div>
-                    
+
                     <div className="flex items-center gap-1.5">
                       <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <circle cx="12" cy="12" r="3" strokeWidth="2" />
@@ -176,7 +176,7 @@ export function IdentityControlSection() {
                       </svg>
                       <span>Automatic</span>
                     </div>
-                    
+
                     <div className="flex items-center gap-1.5">
                       <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
@@ -184,7 +184,7 @@ export function IdentityControlSection() {
                       <span>AWD</span>
                     </div>
                   </div>
-                  
+
                   <div className="flex flex-wrap gap-2 mb-4">
                     <span className="text-xs px-3 py-1 rounded-full bg-blue-500/10 text-blue-400 border border-blue-500/20 font-medium">
                       Low Miles
@@ -193,7 +193,7 @@ export function IdentityControlSection() {
                       Performance
                     </span>
                   </div>
-                  
+
                   <div className="pt-3 border-t border-gray-800 mb-3 space-y-2">
                     <div className="flex items-center gap-1.5 text-sm text-emerald-400">
                       <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -202,7 +202,7 @@ export function IdentityControlSection() {
                       <span>2.5 years / 37,550 miles warranty remaining</span>
                     </div>
                   </div>
-                  
+
                   <div className="pt-3 border-t border-gray-800">
                     <div className="text-sm text-gray-400 flex items-center gap-1.5">
                       <span>Los Angeles, CA</span>
@@ -211,7 +211,7 @@ export function IdentityControlSection() {
                     </div>
                   </div>
                 </div>
-                
+
                 {/* Expand Listing Overlay */}
                 {isHoveringCard && (
                   <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
@@ -301,7 +301,7 @@ export function IdentityControlSection() {
             </div>
           </div>
         </div>
-        
+
         {/* Info callout */}
         <div
           className={`mt-8 max-w-3xl mx-auto bg-blue-500/5 border border-blue-500/20 rounded-2xl p-6 transition-all duration-1000 delay-700 ${
@@ -320,7 +320,7 @@ export function IdentityControlSection() {
               </div>
             </div>
           </div>
-        
+
         <SectionNavigation prevSection="trust-layer-section" nextSection="cta-section" />
       </div>
 
